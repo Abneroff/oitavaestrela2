@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enigma Cósmico - Para Debora</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cosmic-background">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+        <div class="nebula"></div>
+        <div class="particles"></div>
+        <div class="shooting-stars"></div>
+    </div>
+    
+    <div class="container">
+        <!-- PÁGINA INICIAL -->
+        <div class="main-screen" id="mainScreen">
+            <div class="logo-container">
+                <div class="cosmic-eye">
+                    <div class="eye-pupil"></div>
+                </div>
+                <h1 class="main-title">oitava estrela</h1>
+                <p class="subtitle">Uma jornada através dos mistérios do universo</p>
+                <p class="dedication">✨ Feito especialmente para Debora ✨</p>
+            </div>
+            
+            <div class="menu-container">
+                <button class="menu-btn primary" id="startBtn">
+                    <span class="btn-text">INICIAR JORNADA</span>
+                    <div class="btn-glow"></div>
+                </button>
+                
+                <button class="menu-btn secondary" id="aboutBtn">
+                    <span class="btn-text">SOBRE O ENIGMA</span>
+                    <div class="btn-glow"></div>
+                </button>
+            </div>
+            
+            <div class="cosmic-quote">
+                <p id="rotatingQuote">"O cosmos está dentro de nós. Somos feitos de material estelar."</p>
+                <span class="quote-author">- Carl Sagan</span>
+            </div>
+        </div>
+        
+        <!-- TELA SOBRE -->
+        <div class="about-screen hidden" id="aboutScreen">
+            <div class="screen-content">
+                <h2 class="screen-title">SOBRE O ENIGMA CÓSMICO</h2>
+                <div class="about-text">
+                    <p>Uma jornada épica através dos mistérios do universo, criada especialmente para você.</p>
+                    <br>
+                    <p><strong>🌟 12 Fases Desafiadoras</strong><br>
+                    Desde charadas poéticas até códigos binários complexos.</p>
+                    <br>
+                    <p><strong>🧩 Tipos Variados de Enigmas</strong><br>
+                    • Charadas Cósmicas<br>
+                    • Enigmas Visuais com ASCII Art<br>
+                    • Puzzles Codificados<br>
+                    • Sequências Lógicas<br>
+                    • Equações Científicas</p>
+                    <br>
+                    <p><strong>✨ Sistema de Dicas</strong><br>
+                    Quando a escuridão parecer impenetrável, as estrelas oferecerão orientação.</p>
+                    <br>
+                    <p><strong>💝 Uma Surpresa Especial</strong><br>
+                    Ao final da jornada, uma mensagem única te aguarda...</p>
+                </div>
+                <button class="back-btn" id="backFromAbout">← VOLTAR</button>
+            </div>
+        </div>
+
+        <!-- JOGO PRINCIPAL -->
+        <div class="game-interface hidden" id="gameInterface">
+            <div class="game-header">
+                <button class="home-btn" id="homeBtn">🏠 MENU</button>
+                <div class="phase-counter" id="phaseCounter">Fase 1 / 12</div>
+                <div class="enigma-type" id="enigmaType">CHARADA CÓSMICA</div>
+            </div>
+            
+            <div class="enigma-container" id="enigmaContainer">
+                <div class="enigma-text" id="enigmaText"></div>
+                <div class="visual-enigma" id="visualEnigma"></div>
+                <div class="code-enigma" id="codeEnigma"></div>
+            </div>
+            
+            <div class="input-container">
+                <input type="text" id="answerInput" placeholder="Digite sua resposta..." autocomplete="off">
+                <button id="submitBtn">
+                    <span>Enviar</span>
+                    <div class="btn-glow"></div>
+                </button>
+            </div>
+            
+            <div class="message" id="message"></div>
+            <div class="hint-btn" id="hintBtn">💡 Dica</div>
+        </div>
+        
+        <!-- TELA FINAL -->
+        <div class="final-screen hidden" id="finalScreen">
+            <div class="final-animation">
+                <div class="cosmic-eye">
+                    <div class="eye-pupil"></div>
+                </div>
+            </div>
+            <div class="final-text">
+                <div class="typing-text" id="finalTyping"></div>
+            </div>
+            <div class="final-buttons">
+                <button class="menu-btn secondary" id="playAgainBtn">
+                    <span class="btn-text">JOGAR NOVAMENTE</span>
+                    <div class="btn-glow"></div>
+                </button>
+                <button class="menu-btn primary" id="backToMenuBtn">
+                    <span class="btn-text">MENU PRINCIPAL</span>
+                    <div class="btn-glow"></div>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="version-info">Feito com ❤️ para Debora</div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
